@@ -1,0 +1,321 @@
+/* navbar start */
+.navbar {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 200px;
+    padding-top: 20px;
+    /* position: ; */
+}
+.navbar #part1 {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 22px;
+    font-weight: bold;
+    font-size: 18px;    
+}
+.navbar #part2{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 22px;
+}
+.navbar #part1 img{
+    height: 35px;
+}
+
+#buttonSales{
+    border: 1px solid black;
+    border-radius:3px;
+    padding: 12px 15px;
+}
+#buttonStart{
+ border-radius: 3px;
+background-color: rgb(32, 54, 122);
+padding:12px 15px;
+color: white;
+font-size: 16px;
+}
+/* navbar End */
+
+
+    /* /*  section 1st start --> */
+  .poster{
+    display: flex;
+   flex-direction: column;
+    align-items: center;
+    line-height: 1px;
+    margin-top: 40px;
+  }
+#title{
+    font-size: x-large;
+}
+#title span{
+    color: blue;
+}
+.buttons{
+    display: flex;
+    gap: 8px;
+    margin-top: 15px;
+}
+.buttons #button1{
+   border: 1px solid blue;
+    border-radius:5px;
+    padding: 25px 25px;
+    background-color: rgb(28, 28, 124);
+    color: white;
+}
+.buttons #button2{
+   border: 1px solid black;
+    border-radius:3px;
+    padding: 18px 18px;
+    padding-top: 25px;
+    font-size: 15px;
+}
+
+    /* <!-- section 1st end --> */
+/* company link section start */
+.companyName{
+display: flex;
+justify-content: center;
+}
+.companyName #company img{
+     height: 30px;
+     /* margin-top: 50px; */
+     margin:50px 80px ;
+    }
+/* company link section End */
+
+/* video section start */
+ .content{
+  height: 700px;
+  width: 900px;
+  margin-left: 300px;
+  
+ 
+ }
+/* video section end */
+
+
+.backgroundsection{
+    height: 400px;
+    width: max px;
+ background: linear-gradient(rgb(59, 188, 244) 20%,rgba(183, 29, 29, 0.717) 90%, rgb(168, 133, 213) 50%, rgb(212, 222, 243) 20%);
+  border-radius: 90% 90% 900px 900px;
+  /* align-items: center; */
+
+ }
+
+ .content H1{
+    padding-top: 90px;
+    font-size: 60px;
+    text-align: center;
+ }
+  .content p{
+ 
+    padding-top: 90px;
+    font-size: 60px;
+    text-align: center;
+ }
+  .content2 a{
+    margin-left: 40px;
+  }
+
+
+
+  /* four section start */
+  .collabSection ,.projectManagementSection ,.intergrationSection,.slackAI{
+    display: flex;
+  }
+  .collabSection .part1,.projectManagementSection  .part1 ,.intergrationSection .part1 ,.slackAI .part1{
+     margin-top: 120px;
+     margin-left: 70px;
+     margin-right: 10px;
+  }
+  .collabSection .part1 h2 , .projectManagementSection  .part1 h2 ,.intergrationSection .part1 h2,.slackAI .part1 h2{
+    text-decoration: underline;
+  }
+  .collabSection .part1 h1, .projectManagementSection  .part1 h1,.intergrationSection .part1 h1 ,.slackAI .part1 h1{
+    font-size: 40px;
+  }
+  .collabSection .part1 span ,.projectManagementSection  .part1 span, .intergrationSection .part1 span ,.slackAI .part1 span{
+    color:blue;
+    font-size: 60px;
+    /* display: flex; */
+  }
+  .collabSection .part1 p ,.projectManagementSection  .part1 p .intergrationSection .part1 p ,.slackAI .part1 p{
+    font-size: 20px;
+   }
+
+  /* part2  */
+  .collabSection .part2 video ,.projectManagementSection  .part2 video,.intergrationSection .part2 video,.slackAI .part2 video{ 
+    margin-top: 130px;
+    /* margin-right: 20px; */
+   border-radius: 5px;   
+    height: 400px;
+  width: 900px;
+  /* object-fit: cover; */
+ }
+
+/* .Collab{
+   background: linear-gradient(#9336fd63 0%, #0f400970 20%, #c994e8 55%, #fffafa 100%), #fff;
+ border-radius: ;
+} */
+/* .projectManagement{
+   background: linear-gradient(#f3e9e9 0%, #c17def6a 20%, #fbf4ff 55%, #fffafa 100%), #fff;
+   border-radius: 90% 0% 0% 90%;
+} */
+/* .Intergration{
+  background: linear-gradient(#f3e9e9 0%, #c17def6a 20%, #fbf4ff 55%, #fffafa 100%), #fff;
+   border-radius: 90% 0% 0% 60%;
+} */
+ /* agentforce in slack part */
+ .container {
+  height: 500px;
+  width: 700px;
+  background-color: blue;
+  display: flex;
+ }
+
+ .innerContainer #videopart{
+   border-radius: 5px;   
+    height: 400px;
+  width: 900px;
+ object-fit: cover;
+ }
+.Agentforce_in_Slacks {
+      background: linear-gradient(#bb7272 0%, #051b45 20%, #fbf4ff 55%, #fffafa 100%), #fff;
+     border-radius: 90% 20% 90% 0%;
+     margin: 50px;
+    }
+
+  /* part2  */
+   .Agentforce_in_Slacks .agent #part2{ 
+    margin-top: 230px;
+    border-radius: 5px;   
+    height: 400px;
+  width: 200px;
+  }
+
+   /* marketing */
+   .Activity{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+   }
+
+
+   /* advertise section start*/
+ 
+  .Activity{
+          background: linear-gradient(white 0%, #a2c1f9 20%, #fbf4ff 55%,white 100%), #fff;
+          border-radius: 0% 0% 0% 0%;
+    }
+
+   .Activity #report {
+     display: flex;
+     flex-direction: row;
+     justify-content: space-evenly; 
+   }
+  .TitleofVideo{
+    text-align: center;
+  }
+   
+  .Video {
+    display: flex;
+    justify-content: space-evenly;
+  }
+   
+   .video1, .video2, .video3, .video4{
+    border: 2PX solid rgb(237, 232, 232);
+   width: 289px;
+   padding: 12px;
+   background-color: rgb(255, 249, 242);
+  border-radius: 5px;
+   }
+   .video1 img,.video2 img,.video3 img,.video4 img{
+    height: 200px;
+   }
+   .video1 h2, .video2 h2, .video3 h2, .video4 h2{
+    padding-bottom: 40px;
+   }
+
+
+   /* violet section start */
+   .violetContainer{
+    height: 300px;
+    color: rgb(253, 252, 251);
+    background-color: rgb(68, 12, 68);
+    border-radius: 0% 0% 90% 90%;
+   }
+   .violetContainer h1{
+ font-size:xxx-large;
+    padding-top: 90px;
+    text-align: center;
+   }
+
+   .violetContainer .bottons{
+       margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+ 
+   }
+
+   .violetContainer #button1{
+     padding: 15px 25px;
+         font-weight: bold;
+   }
+
+    .violetContainer #button2{
+       border-color: white;
+       color: white;
+       background-color:rgb(68, 12, 68);
+      padding: 15px 25px;
+          font-weight: bold;
+   }
+   /* violet section end */
+
+   /* bottom Section start */
+.lastSection{
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-evenly;
+}
+.lastSection a:hover {
+  color: skyblue;
+  text-decoration: underline black;
+}
+.lastSection div{
+  display: flex;
+  flex-direction: column;
+ gap: 15px;
+}
+
+   /* bottom Section end */
+
+   .line{
+    padding: 1px;
+    margin-top: 90px;
+    width: 1200px;
+    background-color: rgb(137, 137, 137);
+   margin-left: 180px;
+   margin-bottom: 30px;
+   }
+   .bottombar{
+    display: flex;
+     justify-content: space-evenly;
+     padding-bottom: 70px;
+   }
+   .bottombar a{
+   padding-left: 10px;
+   }
+   #blueword {
+    color: blue;
+   }
+   #blueword:hover{
+    text-decoration: underline black;
+   }
+  
